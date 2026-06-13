@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria Barraza | Cuidado Profesional y Empático en Ovalle</title>
+    <meta name="description" content="Veterinaria Barraza en Ovalle. Consulta general, vacunas, implantación de chip, cirugías, radiografías y nuestro servicio destacado de ecografías clínicas avanzadas. Liderado por el Dr. Marcelo Barraza, egresado de la Universidad de Chile.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS Estilos -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar-container">
+        <div class="navbar-wrapper limit-width">
+            <a href="#" class="logo-area">
+                <img src="./Logo%20Veterinaria.png" alt="Logo Veterinaria Barraza" class="logo-img">
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de navegación">
+                <i data-lucide="menu"></i>
+            </button>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio" class="nav-item active">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#ecografia">Ecografías</a>
+                <a href="#tienda">Tienda Online</a>
+                <a href="#contacto">Ubicación</a>
+                <a href="#agendar" class="cta-nav">
+                    <i data-lucide="calendar" class="nav-cta-icon"></i>
+                    <span>Reservar Hora</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-wrapper limit-width grid-2">
+            <div class="hero-content">
+                <div class="badge">
+                    <i data-lucide="shield-check" class="badge-icon"></i>
+                    <span>Prestigio y calidad médica en Ovalle</span>
+                </div>
+                <h1>El cuidado profesional que tu familia merece, muy cerca de ti.</h1>
+                <p class="hero-desc">
+                    En <strong>Veterinaria Barraza</strong> combinamos excelencia clínica con una profunda empatía animal. Liderados por el <strong>Dr. Marcelo Barraza</strong>, egresado de la <strong>Universidad de Chile</strong>, brindamos atención integral para mascotas y animales de trabajo.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#agendar" class="btn btn-primary">
+                        <i data-lucide="calendar-days"></i>
+                        <span>Reservar Hora Online</span>
+                    </a>
+                    <a href="#tienda" class="btn btn-secondary">
+                        <i data-lucide="shopping-bag"></i>
+                        <span>Ver Tienda</span>
+                    </a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <i data-lucide="award" class="trust-icon"></i>
+                        <span>Dirección de U. de Chile</span>
+                    </div>
+                    <div class="trust-item">
+                        <i data-lucide="heart-pulse" class="trust-icon"></i>
+                        <span>Tecnología Avanzada</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-card-wrapper">
+                    <img src="./Foto%201.png" alt="Dr. Marcelo Barraza atendiendo a una mascota" class="hero-img">
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" fill="#F8FAFC"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ================= PILARES DE CONFIANZA ================= -->
+    <section id="nosotros" class="pillars-section bg-light">
+        <div class="limit-width">
+            <div class="section-header center">
+                <span class="subtitle">¿Por qué elegirnos?</span>
+                <h2>Tu tranquilidad y el bienestar de tu mascota son nuestra prioridad</h2>
+            </div>
+            
+            <div class="pillars-grid grid-3">
+                <div class="pillar-card">
+                    <div class="pillar-icon-box blue">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <h3>Respaldo Profesional</h3>
+                    <p>
+                        El Dr. Marcelo Barraza, titulado de la prestigiosa Universidad de Chile, garantiza un criterio clínico de primer nivel respaldado por años de experiencia y actualización constante.
+                    </p>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon-box cyan">
+                        <i data-lucide="activity"></i>
+                    </div>
+                    <h3>Equipamiento de Diagnóstico</h3>
+                    <p>
+                        Invertimos en tecnología médica avanzada (ecografías y radiología) para lograr diagnósticos precisos en minutos, sin necesidad de derivaciones molestas para tu mascota.
+                    </p>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon-box gold">
+                        <i data-lucide="heart"></i>
+                    </div>
+                    <h3>Trato Humano y Empático</h3>
+                    <p>
+                        Para nosotros, tu compañero no es un paciente más. Nos tomamos el tiempo necesario en cada consulta para ofrecer una experiencia cómoda, segura y libre de estrés.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICIO DESTACADO: ECOGRAFÍA ================= -->
+    <section id="ecografia" class="feature-section">
+        <div class="limit-width grid-2 align-center">
+            <div class="feature-image-wrapper">
+                <div class="eco-illustration">
+                    <div class="eco-monitor">
+                        <i data-lucide="scan" class="scan-anim-icon"></i>
+                        <div class="heartbeat-line"></div>
+                    </div>
+                    <div class="eco-tag">
+                        <i data-lucide="sparkles"></i>
+                        <span>Segura y No Invasiva</span>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-content">
+                <div class="badge badge-cyan">
+                    <i data-lucide="target"></i>
+                    <span>Diagnóstico de Alta Precisión</span>
+                </div>
+                <h2>Ecografías Clínicas: La ventana hacia la salud interna de tu mascota</h2>
+                <p class="feature-text">
+                    La ecografía es una herramienta fundamental que nos permite examinar los órganos de tu mascota en tiempo real de forma <strong>rápida, segura y no dolorosa</strong>. Al no utilizar radiación, es ideal para monitoreos frecuentes y diagnósticos precisos sin estrés.
+                </p>
+                
+                <div class="feature-list">
+                    <div class="feature-list-item">
+                        <div class="check-icon"><i data-lucide="check"></i></div>
+                        <div>
+                            <strong>Evaluación de órganos internos:</strong>
+                            <p>Examen detallado de hígado, riñones, bazo, vejiga e intestinos.</p>
+                        </div>
+                    </div>
+                    <div class="feature-list-item">
+                        <div class="check-icon"><i data-lucide="check"></i></div>
+                        <div>
+                            <strong>Diagnóstico de gestación:</strong>
+                            <p>Monitoreo y conteo de cachorros para asegurar un parto seguro.</p>
+                        </div>
+                    </div>
+                    <div class="feature-list-item">
+                        <div class="check-icon"><i data-lucide="check"></i></div>
+                        <div>
+                            <strong>Detección de anomalías y masas:</strong>
+                            <p>Identificación rápida de tumores, cuerpos extraños o fluidos libres.</p>
+                        </div>
+                    </div>
+                    <div class="feature-list-item">
+                        <div class="check-icon"><i data-lucide="check"></i></div>
+                        <div>
+                            <strong>Evaluación del sistema urinario:</strong>
+                            <p>Detección precisa de cálculos, sedimentos o infecciones en riñones y vejiga.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="#agendar" class="btn btn-primary select-eco-btn">
+                    <span>Agendar Ecografía Ahora</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICIOS GENERALES ================= -->
+    <section id="servicios" class="services-section bg-light">
+        <div class="limit-width">
+            <div class="section-header center">
+                <span class="subtitle">Servicios Veterinarios</span>
+                <h2>Salud y bienestar integral para todas las especies</h2>
+                <p class="section-desc">Ofrecemos una amplia gama de especialidades veterinarias destinadas a la prevención, diagnóstico y tratamiento.</p>
+            </div>
+            
+            <div class="services-grid grid-3">
+                <!-- Servicio 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="syringe"></i></div>
+                    <h3>Vacunación e Implantación de Chip</h3>
+                    <p>Vacunas del plan anual para perros y gatos. Implantación de microchip homologado y registro oficial bajo la Ley Cholito.</p>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="scissors"></i></div>
+                    <h3>Cirugía General y Especializada</h3>
+                    <p>Esterilizaciones y cirugías de tejidos blandos. Quirófano totalmente equipado con monitorización anestésica constante.</p>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="bone"></i></div>
+                    <h3>Radiografías Digitales</h3>
+                    <p>Captura inmediata de imágenes óseas, torácicas y abdominales de alta definición para diagnósticos rápidos de fracturas o patologías pulmonares.</p>
+                </div>
+                <!-- Servicio 4 -->
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="smile"></i></div>
+                    <h3>Destartraje por Ultrasonido</h3>
+                    <p>Limpieza dental profunda para eliminar el sarro y prevenir la enfermedad periodontal, infecciones y el mal aliento.</p>
+                </div>
+                <!-- Servicio 5 -->
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="heart-handshake"></i></div>
+                    <h3>Hospitalización Supervisada</h3>
+                    <p>Monitoreo continuo para pacientes posquirúrgicos o con cuadros clínicos delicados que requieran fluidoterapia o medicamentos endovenosos.</p>
+                </div>
+                <!-- Servicio 6 -->
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="test-tube-2"></i></div>
+                    <h3>Toma de Exámenes de Sangre</h3>
+                    <p>Chequeo completo de perfil renal, hepático, hemogramas y hormonas para evaluar de forma certera el estado metabólico de tu mascota.</p>
+                </div>
+            </div>
+
+            <!-- Servicio Especial Animales Mayores -->
+            <div class="large-animals-banner">
+                <div class="large-animals-content">
+                    <div class="la-icon"><i data-lucide="shield-alert"></i></div>
+                    <div>
+                        <h3>Atención de Animales Mayores y de Trabajo (Equinos y Ganado)</h3>
+                        <p>Honrando nuestra tradición en la provincia del Limarí, ofrecemos visitas a terreno para la evaluación y tratamiento de caballos, bovinos, ovinos y caprinos en Ovalle y alrededores.</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/56912345678?text=Hola,%20quisiera%20consultar%20por%20atención%20de%20animales%20mayores%20en%20terreno." target="_blank" class="btn btn-gold">
+                    <i data-lucide="phone"></i>
+                    <span>Consultar Servicio en Terreno</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TIENDA ONLINE ================= -->
+    <section id="tienda" class="shop-section">
+        <div class="limit-width">
+            <div class="shop-header-flex">
+                <div class="section-header">
+                    <span class="subtitle">Tienda Veterinaria</span>
+                    <h2>Farmacia, Alimentos y Accesorios</h2>
+                </div>
+                
+                <!-- Botón Carrito en Cabecera de Tienda -->
+                <div class="cart-trigger" id="cartTrigger">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                    <span class="cart-text">Ver Carrito</span>
+                </div>
+            </div>
+            
+            <!-- Grid de Categorías rápidas -->
+            <div class="categories-filter">
+                <button class="filter-btn active" data-category="todos">Todos los productos</button>
+                <button class="filter-btn" data-category="alimentos">Alimentos Premium</button>
+                <button class="filter-btn" data-category="farmacia">Farmacia Veterinaria</button>
+                <button class="filter-btn" data-category="accesorios">Accesorios</button>
+            </div>
+
+            <!-- Catálogo de productos -->
+            <div class="products-grid grid-4" id="productsGrid">
+                <!-- Producto 1 -->
+                <div class="product-card" data-category="farmacia">
+                    <div class="product-img-box">
+                        <i data-lucide="pill" class="product-placeholder-icon"></i>
+                        <span class="tag-product hot">Recomendado</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Farmacia</span>
+                        <h3>Antiparasitario Bravecto Perros Medianos</h3>
+                        <p class="product-desc">Protección eficaz contra pulgas y garrapatas durante 12 semanas completas.</p>
+                        <div class="product-price-row">
+                            <span class="price">$38.990</span>
+                            <button class="btn-add-cart" data-id="1" data-name="Bravecto Perros Medianos" data-price="38990">
+                                <i data-lucide="plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card" data-category="alimentos">
+                    <div class="product-img-box">
+                        <i data-lucide="package" class="product-placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Alimentos</span>
+                        <h3>Royal Canin Medium Adult 15Kg</h3>
+                        <p class="product-desc">Alimento premium formulado para las necesidades nutricionales de perros adultos de talla mediana.</p>
+                        <div class="product-price-row">
+                            <span class="price">$64.990</span>
+                            <button class="btn-add-cart" data-id="2" data-name="Royal Canin Medium Adult 15Kg" data-price="64990">
+                                <i data-lucide="plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card" data-category="farmacia">
+                    <div class="product-img-box">
+                        <i data-lucide="droplet" class="product-placeholder-icon"></i>
+                        <span class="tag-product sale">Oferta</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Farmacia</span>
+                        <h3>Limpiador Auricular Otiflex 100ml</h3>
+                        <p class="product-desc">Solución ótica para la higiene habitual del conducto auditivo externo de perros y gatos.</p>
+                        <div class="product-price-row">
+                            <span class="price">$12.500</span>
+                            <button class="btn-add-cart" data-id="3" data-name="Otiflex Limpiador Auricular" data-price="12500">
+                                <i data-lucide="plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="product-card" data-category="accesorios">
+                    <div class="product-img-box">
+                        <i data-lucide="sparkles" class="product-placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Accesorios</span>
+                        <h3>Collar de Seguridad Reflectante</h3>
+                        <p class="product-desc">Collar ajustable de alta resistencia con banda reflectiva para paseos nocturnos seguros.</p>
+                        <div class="product-price-row">
+                            <span class="price">$6.990</span>
+                            <button class="btn-add-cart" data-id="4" data-name="Collar Reflectante" data-price="6990">
+                                <i data-lucide="plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="shop-trust-banners grid-3">
+                <div class="s-trust-item">
+                    <i data-lucide="store"></i>
+                    <div>
+                        <h4>Retiro Gratis en Clínica</h4>
+                        <p>Compra online y retira sin costo adicional de lunes a sábado.</p>
+                    </div>
+                </div>
+                <div class="s-trust-item">
+                    <i data-lucide="truck"></i>
+                    <div>
+                        <h4>Despacho a Domicilio en Ovalle</h4>
+                        <p>Despachamos directo a tu hogar dentro del radio urbano de la ciudad.</p>
+                    </div>
+                </div>
+                <div class="s-trust-item">
+                    <i data-lucide="check-circle2"></i>
+                    <div>
+                        <h4>Calidad Profesional Homologada</h4>
+                        <p>Todos los medicamentos y alimentos están autorizados por el SAG.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PANEL CARRITO (SIDEBAR OCULTO) ================= -->
+    <div class="cart-sidebar-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-sidebar-header">
+            <h3><i data-lucide="shopping-cart"></i> Carrito de Compras</h3>
+            <button class="close-cart-btn" id="closeCartBtn"><i data-lucide="x"></i></button>
+        </div>
+        
+        <div class="cart-items-container" id="cartItems">
+            <!-- Items del carrito se cargan con JS -->
+            <div class="cart-empty-message">
+                <i data-lucide="shopping-bag" class="empty-cart-icon"></i>
+                <p>Tu carrito está vacío.</p>
+                <a href="#tienda" class="btn btn-primary close-cart-btn-action">Ver productos</a>
+            </div>
+        </div>
+        
+        <div class="cart-sidebar-footer" id="cartFooter">
+            <div class="cart-summary-row">
+                <span>Subtotal:</span>
+                <span class="cart-subtotal" id="cartSubtotal">$0</span>
+            </div>
+            
+            <div class="delivery-options">
+                <label class="delivery-label">Método de entrega:</label>
+                <div class="delivery-radio-group">
+                    <label class="radio-option">
+                        <input type="radio" name="deliveryMethod" value="retiro" checked>
+                        <span>Retiro en Clínica (Gratis)</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="deliveryMethod" value="envio">
+                        <span>Despacho a Domicilio (+$3.000)</span>
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Formulario compacto para despacho -->
+            <div class="delivery-details-form" id="deliveryDetailsForm" style="display: none;">
+                <div class="form-group-compact">
+                    <label for="shippingAddress">Dirección de Envío</label>
+                    <input type="text" id="shippingAddress" placeholder="Calle, número, depto o villa">
+                </div>
+                <div class="form-group-compact">
+                    <label for="shippingRecipient">Nombre del Destinatario</label>
+                    <input type="text" id="shippingRecipient" placeholder="Quién recibe el producto">
+                </div>
+                <div class="form-group-compact">
+                    <label for="shippingPhone">Teléfono de Contacto</label>
+                    <input type="tel" id="shippingPhone" placeholder="Ej: +56 9 1234 5678">
+                </div>
+            </div>
+            
+            <div class="cart-summary-row total-row">
+                <span>Total a Pagar:</span>
+                <span class="cart-total" id="cartTotal">$0</span>
+            </div>
+            
+            <button class="btn btn-primary btn-checkout" id="checkoutBtn">
+                <span>Proceder al Pago</span>
+                <i data-lucide="credit-card"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= SECCIÓN AGENDAMIENTO DE CITAS ================= -->
+    <section id="agendar" class="booking-section bg-light">
+        <div class="limit-width">
+            <div class="section-header center max-600">
+                <span class="subtitle">Agendamiento Web</span>
+                <h2>Reserva tu cita veterinaria en segundos</h2>
+                <p>Olvídate de las llamadas en espera. Elige el servicio, selecciona el horario que más te acomode y asegura la atención de tu mascota.</p>
+            </div>
+            
+            <div class="booking-card">
+                <div class="booking-progress">
+                    <div class="step active" id="step1-indicator">
+                        <span class="step-num">1</span>
+                        <span class="step-txt">Servicio</span>
+                    </div>
+                    <div class="step" id="step2-indicator">
+                        <span class="step-num">2</span>
+                        <span class="step-txt">Horario</span>
+                    </div>
+                    <div class="step" id="step3-indicator">
+                        <span class="step-num">3</span>
+                        <span class="step-txt">Paciente</span>
+                    </div>
+                </div>
+                
+                <form id="bookingForm" class="booking-form">
+                    
+                    <!-- PASO 1: SERVICIO -->
+                    <div class="booking-step-content active" id="step1-content">
+                        <h3>Paso 1: Selecciona el servicio y el veterinario</h3>
+                        <div class="booking-form-grid">
+                            <div class="form-group">
+                                <label for="bookingService">Servicio Clínico</label>
+                                <select id="bookingService" required>
+                                    <option value="" disabled selected>Selecciona un servicio</option>
+                                    <option value="consulta">Consulta Veterinaria General ($15.000)</option>
+                                    <option value="ecografia">Ecografía Clínica Diagnóstica ($25.000)</option>
+                                    <option value="vacuna">Vacunación Anual (Plan Básico)</option>
+                                    <option value="implantacion-chip">Implantación de Microchip y Registro</option>
+                                    <option value="destartraje">Evaluación para Destartraje Dental</option>
+                                    <option value="sangre">Toma de Exámenes de Sangre</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="bookingVet">Médico Veterinario</label>
+                                <select id="bookingVet" required>
+                                    <option value="dr-marcelo" selected>Dr. Marcelo Barraza (Universidad de Chile)</option>
+                                    <option value="cualquiera">Cualquier profesional disponible</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-primary next-step-btn" data-next="2">
+                                <span>Continuar</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- PASO 2: HORARIO -->
+                    <div class="booking-step-content" id="step2-content">
+                        <h3>Paso 2: Elige el día y la hora de atención</h3>
+                        <div class="booking-form-grid date-time-grid">
+                            <div class="form-group">
+                                <label for="bookingDate">Fecha de la Cita</label>
+                                <input type="date" id="bookingDate" required>
+                                <span class="input-info">Lunes a Sábados (Domingos cerrado).</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Bloques Horarios Disponibles</label>
+                                <div class="time-slots-grid" id="timeSlotsContainer">
+                                    <span class="no-date-msg">Selecciona una fecha primero.</span>
+                                </div>
+                                <input type="hidden" id="selectedTime" required>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-secondary prev-step-btn" data-prev="1">Volver</button>
+                            <button type="button" class="btn btn-primary next-step-btn" id="toStep3Btn" data-next="3" disabled>
+                                <span>Continuar</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- PASO 3: PACIENTE -->
+                    <div class="booking-step-content" id="step3-content">
+                        <h3>Paso 3: Datos de contacto y de la mascota</h3>
+                        <div class="booking-form-grid">
+                            <div class="form-group">
+                                <label for="clientName">Nombre del Propietario</label>
+                                <input type="text" id="clientName" placeholder="Ej: Juan Pérez" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientPhone">Teléfono de Contacto (WhatsApp)</label>
+                                <input type="tel" id="clientPhone" placeholder="Ej: +56 9 1234 5678" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="petName">Nombre de la Mascota</label>
+                                <input type="text" id="petName" placeholder="Ej: Toby" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="petSpecies">Especie</label>
+                                <select id="petSpecies" required>
+                                    <option value="" disabled selected>Selecciona una especie</option>
+                                    <option value="perro">Perro (Canino)</option>
+                                    <option value="gato">Gato (Felino)</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-secondary prev-step-btn" data-prev="2">Volver</button>
+                            <button type="submit" class="btn btn-primary btn-submit-booking">
+                                <i data-lucide="check"></i>
+                                <span>Confirmar mi Cita</span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+
+        </div>
+    </section>
+
+    <!-- ================= MODAL ÉXITO DE RESERVA ================= -->
+    <div class="booking-modal-overlay" id="successModalOverlay"></div>
+    <div class="booking-modal" id="successModal">
+        <div class="modal-success-header">
+            <div class="success-icon-container">
+                <i data-lucide="check-circle"></i>
+            </div>
+            <h3>¡Cita agendada con éxito!</h3>
+            <p>Hemos reservado tu turno médico en Veterinaria Barraza.</p>
+        </div>
+        
+        <div class="modal-booking-details">
+            <div class="detail-row">
+                <span>Mascota:</span>
+                <strong id="modalPetName">Toby</strong>
+            </div>
+            <div class="detail-row">
+                <span>Servicio:</span>
+                <strong id="modalService">Consulta Veterinaria General</strong>
+            </div>
+            <div class="detail-row">
+                <span>Fecha y Hora:</span>
+                <strong id="modalDateTime">15 de Junio, 10:30 hrs</strong>
+            </div>
+            <div class="detail-row">
+                <span>Veterinario:</span>
+                <strong id="modalVet">Dr. Marcelo Barraza</strong>
+            </div>
+        </div>
+        
+        <div class="modal-success-footer">
+            <p>Se ha enviado una confirmación a tu número de contacto.</p>
+            <button class="btn btn-primary close-modal-btn" id="closeModalBtn">Entendido</button>
+        </div>
+    </div>
+
+    <!-- ================= UBICACIÓN, HORARIOS Y CONTACTO ================= -->
+    <section id="contacto" class="contact-section">
+        <div class="limit-width grid-2 align-stretch">
+            
+            <!-- Columna de datos y horarios -->
+            <div class="contact-info-panel">
+                <div class="section-header">
+                    <span class="subtitle">¿Dónde estamos?</span>
+                    <h2>Nuestra Clínica en Ovalle</h2>
+                    <p>Visítanos en nuestro centro clínico equipado para el cuidado integral de tu mascota. Ante cualquier duda o urgencia, no dudes en escribirnos.</p>
+                </div>
+                
+                <div class="contact-details-list">
+                    <div class="contact-detail-card">
+                        <div class="cd-icon"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Antofagasta 457, Ovalle, Región de Coquimbo, Chile.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail-card">
+                        <div class="cd-icon"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4>Teléfono de Atención</h4>
+                            <p><a href="tel:532627121">(53) 2627121</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail-card">
+                        <div class="cd-icon"><i data-lucide="mail"></i></div>
+                        <div>
+                            <h4>Correo Electrónico</h4>
+                            <p><a href="mailto:contacto@veterinariabarraza.cl">contacto@veterinariabarraza.cl</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="business-hours-box">
+                    <h4><i data-lucide="clock"></i> Horarios de Atención</h4>
+                    <ul class="hours-list">
+                        <li>
+                            <span>Lunes a Jueves:</span>
+                            <strong>09:00 - 13:00 y 15:00 - 18:00</strong>
+                        </li>
+                        <li>
+                            <span>Viernes (Horario Continuado):</span>
+                            <strong>09:00 - 18:00</strong>
+                        </li>
+                        <li>
+                            <span>Sábado:</span>
+                            <strong>09:00 - 14:00</strong>
+                        </li>
+                        <li class="closed">
+                            <span>Domingo:</span>
+                            <strong>Cerrado</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Columna del mapa de Google Maps -->
+            <div class="map-panel">
+                <div class="map-container">
+                    <!-- Mapa de Google Maps enfocado en Antofagasta 457, Ovalle -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3435.5398246377743!2d-71.2016335!3d-30.5978187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x968c4a457497d39d%3A0xc3f34484e5b306b6!2sAntofagasta%20457%2C%20Ovalle%2C%20Coquimbo!5e0!3m2!1ses-419!2scl!4v1718228399587!5m2!1ses-419!2scl" 
+                        class="google-map" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="map-cta">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Antofagasta+457,+Ovalle" target="_blank" class="btn btn-primary btn-map-nav">
+                            <i data-lucide="navigation"></i>
+                            <span>Cómo llegar con Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer-section">
+        <div class="footer-top limit-width grid-4">
+            <!-- Columna 1: Info e Identidad -->
+            <div class="footer-col brand-col">
+                <img src="./Logo%20Veterinaria.png" alt="Logo Veterinaria Barraza" class="footer-logo">
+                <p class="footer-about">
+                    Atención veterinaria clínica avanzada y humana en Ovalle. Dirigido por profesionales graduados de la Universidad de Chile.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/veterinariabarrazaovalle/?locale=es_LA" target="_blank" aria-label="Facebook de la Veterinaria"><i data-lucide="facebook"></i></a>
+                    <a href="https://www.instagram.com/veterinaria_barraza/" target="_blank" aria-label="Instagram de la Veterinaria"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+            
+            <!-- Columna 2: Enlaces Rápidos -->
+            <div class="footer-col">
+                <h4>Enlaces Útiles</h4>
+                <ul class="footer-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios Clínicos</a></li>
+                    <li><a href="#ecografia">Ecografías</a></li>
+                    <li><a href="#tienda">Tienda Online</a></li>
+                </ul>
+            </div>
+            
+            <!-- Columna 3: Servicios -->
+            <div class="footer-col">
+                <h4>Servicios Destacados</h4>
+                <ul class="footer-menu">
+                    <li><a href="#ecografia">Ecografía Abdominal</a></li>
+                    <li><a href="#servicios">Radiografía Digital</a></li>
+                    <li><a href="#servicios">Destartraje Dental</a></li>
+                    <li><a href="#servicios">Implantación de Microchip</a></li>
+                    <li><a href="#servicios">Atención en Terreno</a></li>
+                </ul>
+            </div>
+            
+            <!-- Columna 4: Acreditaciones e info legal -->
+            <div class="footer-col auth-col">
+                <h4>Dirección Médica</h4>
+                <p class="auth-name">Dr. Marcelo Barraza</p>
+                <span class="auth-detail">Médico Veterinario egresado de la Universidad de Chile.</span>
+                <div class="uchile-seal">
+                    <div class="seal-icon-placeholder">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <span>Médico Titulado U. de Chile</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="limit-width footer-bottom-flex">
+                <p>&copy; 2026 Veterinaria Barraza. Todos los derechos reservados.</p>
+                <p>Diseñado con <i data-lucide="heart" class="footer-heart-icon"></i> para el cuidado y salud de tu mascota.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= BOTÓN DE WHATSAPP FLOTANTE ================= -->
+    <a href="https://wa.me/56912345678?text=Hola!%20Quisiera%20hacer%20una%20consulta%20médica%20o%20cotización." class="whatsapp-floating" target="_blank" aria-label="Chatear por WhatsApp">
+        <i data-lucide="phone-call" class="wa-icon-call"></i>
+        <span class="wa-tooltip">¿Dudas? Chatea con nosotros</span>
+    </a>
+
+    <!-- Lógica JavaScript -->
+    <script src="./script.js"></script>
+</body>
+</html>
